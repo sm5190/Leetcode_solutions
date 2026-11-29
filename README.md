@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/sm5190/Leetcode_solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/sm5190/Leetcode_solutions/tree/master/0133-clone-graph) |
 | [0347-top-k-frequent-elements](https://github.com/sm5190/Leetcode_solutions/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/sm5190/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/sm5190/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sm5190/Leetcode_solutions/tree/master/0694-number-of-distinct-islands) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sm5190/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/sm5190/Leetcode_solutions/tree/master/0092-reverse-linked-list-ii) |
+| [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
 ## Sorting
 |  |
 | ------- |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/sm5190/Leetcode_solutions/tree/master/0347-top-k-frequent-elements) |
+| [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -229,5 +232,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
 | [0981-time-based-key-value-store](https://github.com/sm5190/Leetcode_solutions/tree/master/0981-time-based-key-value-store) |
 <!---LeetCode Topics End-->
