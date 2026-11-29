@@ -34,5 +34,5 @@ class LFUCache:
             del self.key2freq[delkey]
         self.key2val[key] = value
         self.key2freq[key] = 1
-        self.freq2key[1][key] = 1
+        self.freq2key[1][key] = None
         self.minf = 1
