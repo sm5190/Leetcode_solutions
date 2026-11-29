@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/sm5190/Leetcode_solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
 | [0424-longest-repeating-character-replacement](https://github.com/sm5190/Leetcode_solutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0460-lfu-cache](https://github.com/sm5190/Leetcode_solutions/tree/master/0460-lfu-cache) |
 | [0560-subarray-sum-equals-k](https://github.com/sm5190/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0694-number-of-distinct-islands](https://github.com/sm5190/Leetcode_solutions/tree/master/0694-number-of-distinct-islands) |
 | [0981-time-based-key-value-store](https://github.com/sm5190/Leetcode_solutions/tree/master/0981-time-based-key-value-store) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sm5190/Leetcode_solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/sm5190/Leetcode_solutions/tree/master/0092-reverse-linked-list-ii) |
 | [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
+| [0460-lfu-cache](https://github.com/sm5190/Leetcode_solutions/tree/master/0460-lfu-cache) |
 ## Sorting
 |  |
 | ------- |
@@ -233,5 +235,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0355-design-twitter](https://github.com/sm5190/Leetcode_solutions/tree/master/0355-design-twitter) |
+| [0460-lfu-cache](https://github.com/sm5190/Leetcode_solutions/tree/master/0460-lfu-cache) |
 | [0981-time-based-key-value-store](https://github.com/sm5190/Leetcode_solutions/tree/master/0981-time-based-key-value-store) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0460-lfu-cache](https://github.com/sm5190/Leetcode_solutions/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
