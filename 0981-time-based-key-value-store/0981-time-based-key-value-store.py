@@ -1,7 +1,7 @@
 class TimeMap:
 
     def __init__(self):
-        self.times={}
+        self.times=defaultdict(list)
         
 
     def set(self, key: str, value: str, timestamp: int) -> None:
