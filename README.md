@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/sm5190/Leetcode_solutions/tree/master/0994-rotting-oranges) |
 | [1741-sort-array-by-increasing-frequency](https://github.com/sm5190/Leetcode_solutions/tree/master/1741-sort-array-by-increasing-frequency) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/sm5190/Leetcode_solutions/tree/master/1993-sum-of-all-subset-xor-totals) |
+| [2050-parallel-courses-iii](https://github.com/sm5190/Leetcode_solutions/tree/master/2050-parallel-courses-iii) |
 | [2356-largest-combination-with-bitwise-and-greater-than-zero](https://github.com/sm5190/Leetcode_solutions/tree/master/2356-largest-combination-with-bitwise-and-greater-than-zero) |
 | [2625-increment-submatrices-by-one](https://github.com/sm5190/Leetcode_solutions/tree/master/2625-increment-submatrices-by-one) |
 ## Prefix Sum
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0152-maximum-product-subarray](https://github.com/sm5190/Leetcode_solutions/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/sm5190/Leetcode_solutions/tree/master/0213-house-robber-ii) |
+| [2050-parallel-courses-iii](https://github.com/sm5190/Leetcode_solutions/tree/master/2050-parallel-courses-iii) |
 ## Matrix
 |  |
 | ------- |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/sm5190/Leetcode_solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sm5190/Leetcode_solutions/tree/master/0210-course-schedule-ii) |
 | [0269-alien-dictionary](https://github.com/sm5190/Leetcode_solutions/tree/master/0269-alien-dictionary) |
+| [2050-parallel-courses-iii](https://github.com/sm5190/Leetcode_solutions/tree/master/2050-parallel-courses-iii) |
 ## Union-Find
 |  |
 | ------- |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0133-clone-graph](https://github.com/sm5190/Leetcode_solutions/tree/master/0133-clone-graph) |
 | [0547-number-of-provinces](https://github.com/sm5190/Leetcode_solutions/tree/master/0547-number-of-provinces) |
+| [2050-parallel-courses-iii](https://github.com/sm5190/Leetcode_solutions/tree/master/2050-parallel-courses-iii) |
 ## Quicksort
 |  |
 | ------- |
@@ -241,4 +245,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0460-lfu-cache](https://github.com/sm5190/Leetcode_solutions/tree/master/0460-lfu-cache) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [2050-parallel-courses-iii](https://github.com/sm5190/Leetcode_solutions/tree/master/2050-parallel-courses-iii) |
 <!---LeetCode Topics End-->
